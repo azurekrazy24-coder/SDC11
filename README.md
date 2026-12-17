@@ -37,8 +37,8 @@ tests/    → unit test
 
 ## 👤 Author
 
-- Nama: [Nama Anda]
-- NIM: [NIM Anda]
+- Nama: [Aril Bagus Saputra]
+- NIM: [E41251819]
 
 ## 📝 Catatan
 
